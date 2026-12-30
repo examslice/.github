@@ -7,11 +7,10 @@
 <p align="center">
   <a href="https://examslice.cc/"><strong>Live Studio (EN)</strong></a> ·
   <a href="https://examslice.cc/zh-CN/"><strong>在线演示站 (中文)</strong></a> ·
-  <a href="https://examslice.cc/zh-CN/playground"><strong>在线工作台</strong></a> ·
   <a href="https://examslice.cc/docs"><strong>SDK Docs</strong></a> ·
   <a href="https://examslice.cc/compare"><strong>Open Source vs. Pro</strong></a> ·
-  <a href="https://huggingface.co/examslice/examslice-models"><strong>Hugging Face</strong></a> ·
-  <a href="https://www.modelscope.cn/models/neatfold/examslice-models"><strong>ModelScope</strong></a>
+  <a href="https://www.npmjs.com/package/examslice"><strong>npm</strong></a> ·
+  <a href="mailto:ooxpage@gmail.com">ooxpage@gmail.com</a>
 </p>
 
 ---
@@ -64,7 +63,7 @@ console.log(result.nodes); // Section → Question → Sub-Question → Figure
 
 ---
 
-### Open Source vs. Commercial Pro
+### Contact & Commercial Pro Deployments
 
-- **ExamSlice (Apache-2.0)**: Zero-backend WebGPU & CPU (WASM) splitting, multi-level nesting, 1/2/3-column & 65/35 workbooks, PNG/JSON export.
-- **Spilt Commercial Pro**: 97.7% F1@50 production accuracy, handwriting removal, LaTeX / Table / Word transcription, cross-page stitching & 200+ page book queue — see [Feature Comparison](https://examslice.cc/compare).
+- **Engineering & Commercial Evaluation**: [`ooxpage@gmail.com`](mailto:ooxpage@gmail.com)
+- **Open Source vs. Commercial Pro (97.7% F1 · Handwriting Removal · Word/LaTeX)**: [examslice.cc/compare](https://examslice.cc/compare)
