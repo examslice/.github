@@ -36,7 +36,7 @@
 
 | Resource | Description | Links |
 | --- | --- | --- |
-| **[`examslice/examslice`](https://github.com/examslice/examslice)** | Core TypeScript SDK (`@examslice/core`, `@examslice/webgpu`, `examslice`), 3.35 MB Pure-2D Layout-Graph Transformer, recursive XY-Cut, and interactive Studio app. | [Live Studio](https://examslice.cc/) · [Docs](https://examslice.cc/docs) · [Apache-2.0](https://github.com/examslice/examslice/blob/main/LICENSE) |
+| **[`examslice/examslice`](https://github.com/examslice/examslice)** | Core TypeScript SDK (`@examslice/core`, `@examslice/webgpu`, `examslice`), 3.35 MB Pure-2D Layout-Graph Transformer, recursive XY-Cut, and interactive Studio app. | [npm (`examslice`)](https://www.npmjs.com/package/examslice) · [Live Studio](https://examslice.cc/) · [Docs](https://examslice.cc/docs) · [Apache-2.0](https://github.com/examslice/examslice/blob/main/LICENSE) |
 | **[`examslice/examslice-models`](https://huggingface.co/examslice/examslice-models)** | FP16 ONNX weights (PP-DocLayout-Plus-L, OCR line cue detector, 3.35 MB Pure-2D Grouper) with SHA-256 `manifest.json` on Hugging Face. | [Hugging Face](https://huggingface.co/examslice/examslice-models) |
 | **[`neatfold/examslice-models`](https://www.modelscope.cn/models/neatfold/examslice-models)** | Official China CDN mirror for all 7 FP16 ONNX weights & manifest with CORS headers for fast in-browser loading. | [ModelScope](https://www.modelscope.cn/models/neatfold/examslice-models) |
 
