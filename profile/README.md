@@ -5,8 +5,9 @@
 </p>
 
 <p align="center">
-  <a href="https://examslice.cc/"><strong>Live Studio & Playground</strong></a> ·
-  <a href="https://examslice.cc/playground"><strong>在线工作台</strong></a> ·
+  <a href="https://examslice.cc/"><strong>Live Studio (EN)</strong></a> ·
+  <a href="https://examslice.cc/zh-CN/"><strong>在线演示站 (中文)</strong></a> ·
+  <a href="https://examslice.cc/zh-CN/playground"><strong>在线工作台</strong></a> ·
   <a href="https://examslice.cc/docs"><strong>SDK Docs</strong></a> ·
   <a href="https://examslice.cc/compare"><strong>Open Source vs. Pro</strong></a> ·
   <a href="https://huggingface.co/examslice/examslice-models"><strong>Hugging Face</strong></a> ·
