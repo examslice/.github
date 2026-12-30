@@ -67,3 +67,8 @@ console.log(result.nodes); // Section → Question → Sub-Question → Figure
 
 - **Engineering & Commercial Evaluation**: [`ooxpage@gmail.com`](mailto:ooxpage@gmail.com)
 - **Open Source vs. Commercial Pro (97.7% F1 · Handwriting Removal · Word/LaTeX)**: [examslice.cc/compare](https://examslice.cc/compare)
+- **WeChat Tech Support**: Scan below and note **`ExamSlice`**
+
+<p>
+  <img src="https://raw.githubusercontent.com/examslice/examslice/main/docs/assets/wechat-qr.png" alt="ExamSlice WeChat QR Code" width="148" />
+</p>
